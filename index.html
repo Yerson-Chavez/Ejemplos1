@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rutaverde - Panel del administrador</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <main class="app-movil">
+    <!-- Cabecera -->
+    <header class="cabecera">
+      <button class="btn-icono" aria-label="Regresar">←</button>
+      <span class="marca">Rutaverde</span>
+      <button class="btn-perfil">Perfil</button>
+    </header>
+
+    <!-- Contenido principal -->
+    <section class="contenido">
+      <h1 class="titulo-principal">Panel del administrador</h1>
+
+      <!-- Tarjetas de resumen -->
+      <div class="resumen-grid">
+        <article class="tarjeta-metrica">
+          <span class="etiqueta-metrica">Rutas activas</span>
+          <strong class="valor-metrica">12</strong>
+        </article>
+        <article class="tarjeta-metrica tarjeta-alerta">
+          <span class="etiqueta-metrica">Alertas</span>
+          <strong class="valor-metrica">3</strong>
+        </article>
+      </div>
+
+      <!-- Buscador -->
+      <div class="buscador">
+        <span class="icono-buscar" aria-hidden="true">🔍</span>
+        <input type="search" placeholder="Buscar ruta..." aria-label="Buscar ruta">
+      </div>
+
+      <!-- Lista de rutas -->
+      <ul class="lista-rutas">
+        <li class="item-ruta">
+          <div class="info-ruta">
+            <span class="nombre-ruta">Ruta 01</span>
+            <span class="separador">·</span>
+            <span class="estado estado-activa">Activa</span>
+          </div>
+          <button class="btn-ver">Ver</button>
+        </li>
+
+        <li class="item-ruta">
+          <div class="info-ruta">
+            <span class="nombre-ruta">Ruta 02</span>
+            <span class="separador">·</span>
+            <span class="estado estado-retraso">Retraso</span>
+          </div>
+          <button class="btn-ver">Ver</button>
+        </li>
+      </ul>
+
+      <!-- Acción principal -->
+      <button class="btn-crear">+ Crear nueva ruta</button>
+    </section>
+
+    <!-- Barra inferior -->
+    <nav class="barra-inferior" aria-label="Navegación principal">
+      <a href="#" class="nav-item">
+        <span class="nav-icono">⌂</span>
+        <span>Inicio</span>
+      </a>
+      <a href="#" class="nav-item activo">
+        <span class="nav-icono">➤</span>
+        <span>Rutas</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="nav-icono">☰</span>
+        <span>Reportes</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="nav-icono">☺</span>
+        <span>Perfil</span>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
