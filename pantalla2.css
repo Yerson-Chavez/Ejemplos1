@@ -1,0 +1,201 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #e4ede7;
+  color: #163020;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.app-movil {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  background-color: #f4f8f5;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 12px 32px rgba(22, 48, 32, 0.12);
+}
+
+/* Cabecera */
+.cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #dfece4;
+}
+
+.btn-icono {
+  background-color: #eef5f0;
+  border: none;
+  color: #1b6b3a;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.titulo-cabecera {
+  font-size: 18px;
+  font-weight: 700;
+  color: #143622;
+  letter-spacing: -0.3px;
+}
+
+.espaciador-cabecera {
+  width: 36px;
+}
+
+/* Contenido */
+.contenido {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Progreso */
+.bloque-progreso {
+  background-color: #ffffff;
+  border: 1px solid #d9ebe0;
+  border-radius: 18px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.texto-progreso {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1b6b3a;
+}
+
+.barra-progreso {
+  width: 100%;
+  height: 10px;
+  background-color: #e4f0e8;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barra-progreso-relleno {
+  width: 40%;
+  height: 100%;
+  background-color: #1e7e44;
+  border-radius: 999px;
+}
+
+/* Tarjeta del punto */
+.tarjeta-punto {
+  background-color: #ffffff;
+  border: 1px solid #d9ebe0;
+  border-radius: 20px;
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-shadow: 0 6px 18px rgba(27, 107, 58, 0.06);
+}
+
+.encabezado-punto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.etiqueta-punto {
+  font-size: 13px;
+  font-weight: 600;
+  color: #53705e;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.badge-orden {
+  background-color: #e3f5ea;
+  color: #186a38;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.direccion-punto {
+  font-size: 24px;
+  font-weight: 700;
+  color: #143622;
+}
+
+.acciones-punto {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.btn-principal {
+  width: 100%;
+  background-color: #1e7e44;
+  color: #ffffff;
+  border: none;
+  border-radius: 16px;
+  padding: 15px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(30, 126, 68, 0.22);
+}
+
+.btn-secundario {
+  width: 100%;
+  background-color: #fef0e2;
+  color: #b85d14;
+  border: 1px solid #f7d9bd;
+  border-radius: 16px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Barra inferior */
+.barra-inferior {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background-color: #ffffff;
+  border-top: 1px solid #dfece4;
+  padding: 10px 8px 14px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  color: #6b8776;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.nav-icono {
+  font-size: 17px;
+}
+
+.nav-item.activo {
+  color: #1b6b3a;
+  font-weight: 700;
+}
