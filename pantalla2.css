@@ -4,6 +4,29 @@
   padding: 0;
 }
 
+
+Hazme el HTML y CSS de estas 3 pantallas de celular.
+Dame archivos separados: index.html, pantalla2.html, pantalla3.html
+y un solo estilos.css compartido, conectado en cada HTML.
+
+Pantalla 1, de arriba hacia abajo: cabecera con el título "Rutaverde",
+saludo "Hola, Rosa", tarjeta con "Hoy pasa a las 5:30 pm" y un botón
+"Activar aviso", y barra inferior con Inicio, Ruta y Panel.
+Pantalla 2, de arriba hacia abajo: cabecera con flecha de regreso y
+"Ruta 03", texto "Progreso: 8 de 20 puntos", tarjeta con "Av. Lima 120"
+y los botones "Marcar recogido" y "Reportar problema".
+Pantalla 3, de arriba hacia abajo: cabecera con flecha de regreso y
+"Rutaverde", título "Panel del administrador", dos tarjetas
+("Rutas activas 12" y "Alertas 3"), una lista de rutas con botón "Ver"
+y un botón "Crear nueva ruta".
+
+Enlaces entre pantallas:
+- El botón "Activar aviso" de la pantalla 1 lleva a pantalla2.html.
+- El botón "Marcar recogido" de la pantalla 2 lleva a pantalla3.html.
+- El botón "Crear nueva ruta" de la pantalla 3 lleva a index.html.
+- La flecha de regreso de las pantallas 2 y 3 lleva a index.html.
+
+
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background-color: #e4ede7;
